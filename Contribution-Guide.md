@@ -4,6 +4,8 @@ As mentioned, this library is a very sketchy port of `p5.js`. This library mostl
 
  - Just create a separate branch and raise a PR against `main`.😄 
 
+If you are asking what are the next plans, honestly I don't know because I'm also learning this generative art and design system and I'll keep developing it as I dive deeper and deeper. 
+If you have better ideas for it please do feel free to reach out to me on Twitter ([@CuriousNikhyl](https://twitter.com/CuriousNikhyl)). I would like to discuss.
 
 There are a lot of ideas that can be ported in this library, like 
 1. There's one awesome library called matter.js https://brm.io/matter-js/. This deals with 2d rigid bodies. This can be achieved by extending Jetpack Compose Canvas to draw more awesome shapes and bodies.
